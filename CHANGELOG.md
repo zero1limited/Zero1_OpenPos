@@ -10,7 +10,6 @@
 - `openpos.receipt.print.actions` container next to the receipt's "Print receipt" button, for extensions adding other ways to print (e.g. zero1/open-pos-star-passprnt).
 
 ### Changed
-- zero1/open-pos-default-theme: generated files are no longer shipped with the module. Hyva prerequisites / installation documentation must be followed during OpenPOS install.
 - Receipt header and footer now keep line breaks from plain multi-line text, so addresses etc. can be pasted in as-is. Content already using HTML line breaks / block elements is unchanged.
 - Module integration mode now stops layout XML of modules that aren't allowed from loading on the POS store, rather than removing their blocks after layout is built. Their layout can no longer remove, move or restyle POS elements, and core blocks are no longer removed because a 3rd party module replaces their class.
 - Changing module integration settings now marks the Layouts and Blocks HTML output caches as invalidated.
